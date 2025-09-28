@@ -4,6 +4,8 @@ use grid::Grid;
 use grid::Point;
 use once_cell::sync::Lazy;
 use std::sync::Mutex;
+use grid::Agent;
+use crate::grid::Street;
 
 static GRID: Lazy<Mutex<Grid>> = Lazy::new(|| Mutex::new(Grid::new(100, 100)));
 
@@ -17,34 +19,64 @@ fn greet(name: &str) -> String {
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![greet, put_point_on_grid, get_grid])
+        .invoke_handler(tauri::generate_handler![greet, get_grid, get_agents])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }
 
-#[tauri::command]
-fn put_point_on_grid(coord: &str) -> Vec<Point> {
+// #[tauri::command]
+// fn put_point_on_grid(coord: &str) -> Vec<Point> {
+//
+//     let parts: Vec<&str> = coord.split(".").collect();
+//     let (x, y) = {(
+//         parts[0].parse().unwrap(),
+//         parts[1].parse().unwrap()
+//     )};
+//
+//     let mut grid = GRID.lock().unwrap();
+//
+//     grid.put(x, y);
+//     println!("{}", grid);
+//     grid.clone().points
+// }
 
-    let parts: Vec<&str> = coord.split(".").collect();
-    let (x, y) = {(
-        parts[0].parse().unwrap(),
-        parts[1].parse().unwrap()
-    )};
-
-    let mut grid = GRID.lock().unwrap();
-
-    grid.put(x, y);
-    println!("{}", grid);
-    grid.clone().points
-}
-
-fn populate_grid(amount: i32) {
-    let mut grid = Grid::new(10, 10);
-    grid.populate_rng(amount);
-    println!("{}", grid);
-}
+// fn populate_grid(amount: i32) {
+//     let mut grid = Grid::new(10, 10);
+//     grid.populate_rng(amount);
+//     println!("{}", grid);
+// }
 
 #[tauri::command]
 fn get_grid() -> Grid {
+    GRID.lock().unwrap().add_street(Street {
+        points: vec![
+            Point::new(1, 1),
+            Point::new(1, 4),
+            Point::new(3, 5),
+            Point::new(5, 6),
+            Point::new(6, 9),
+            Point::new(8, 15),
+            Point::new(10, 20),
+            Point::new(11, 22),
+            Point::new(15, 24),
+            Point::new(20, 26),
+            Point::new(30, 30),
+            Point::new(40, 34),
+            Point::new(45, 36),
+            Point::new(48, 38),
+            Point::new(50, 40),
+            Point::new(52, 44),
+            Point::new(55, 48),
+            Point::new(60, 55),
+            Point::new(65, 63),
+            Point::new(71, 70),
+        ]
+    });
+
     GRID.lock().unwrap().clone()
+}
+
+#[tauri::command]
+fn get_agents() -> Vec<Agent> {
+    GRID.lock().unwrap().agents.clone()
 }
