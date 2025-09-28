@@ -4,6 +4,7 @@ use grid::Grid;
 use grid::Point;
 use once_cell::sync::Lazy;
 use std::sync::Mutex;
+use tauri::{Emitter, Runtime};
 use grid::Agent;
 use crate::grid::Street;
 
@@ -19,7 +20,7 @@ fn greet(name: &str) -> String {
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![greet, get_grid, get_agents])
+        .invoke_handler(tauri::generate_handler![greet, get_grid, get_agents, start_agent])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }
@@ -79,4 +80,12 @@ fn get_grid() -> Grid {
 #[tauri::command]
 fn get_agents() -> Vec<Agent> {
     GRID.lock().unwrap().agents.clone()
+}
+
+#[tauri::command]
+async fn start_agent<R: Runtime>(window: tauri::Window<R>) {
+    for _ in 0..10 {
+        window.emit("move_agent", {}).unwrap();
+        std::thread::sleep(std::time::Duration::from_secs(1));
+    }
 }
