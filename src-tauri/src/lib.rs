@@ -71,6 +71,40 @@ fn get_grid() -> Grid {
             Point::new(60, 55),
             Point::new(65, 63),
             Point::new(71, 70),
+            Point::new(73, 74),
+            Point::new(74, 79),
+            Point::new(74, 81),
+            Point::new(74, 86),
+            Point::new(75, 91),
+            Point::new(77, 95),
+        ]
+    });
+    GRID.lock().unwrap().add_street(Street {
+        points: vec![
+            Point::new(30, 30),
+            Point::new(34, 35),
+            Point::new(36, 39),
+            Point::new(37, 44),
+            Point::new(37, 49),
+            Point::new(36, 53),
+            Point::new(34, 56),
+            Point::new(32, 57),
+            Point::new(30, 59),
+            Point::new(28, 62),
+            Point::new(27, 66),
+            Point::new(28, 69),
+            Point::new(29, 70),
+            Point::new(31, 71),
+            Point::new(34, 72),
+            Point::new(38, 73),
+            Point::new(44, 74),
+            Point::new(52, 75),
+            Point::new(56, 76),
+            Point::new(60, 78),
+            Point::new(64, 80),
+            Point::new(69, 81),
+            Point::new(73, 81),
+            Point::new(74, 81),
         ]
     });
 
