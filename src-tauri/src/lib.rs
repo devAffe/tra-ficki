@@ -84,8 +84,16 @@ fn get_agents() -> Vec<Agent> {
 
 #[tauri::command]
 async fn start_agent<R: Runtime>(window: tauri::Window<R>) {
-    for _ in 0..10 {
-        window.emit("move_agent", {}).unwrap();
-        std::thread::sleep(std::time::Duration::from_secs(1));
+
+    let mut agent = Agent { position: Point::new(1, 1) };
+
+    // agent.go_to(Point::new(1, 4));
+    let street_points = GRID.lock().unwrap().streets[0].points.clone();
+    for i in 0..street_points.len() {
+        let new_pos = &street_points[i];
+        agent.go_to(new_pos.clone());
+
+        window.emit("move_agent", &agent).unwrap();
+        std::thread::sleep(std::time::Duration::from_millis(300));
     }
 }

@@ -41,8 +41,14 @@ export class CanvasComponent implements AfterViewInit, OnInit {
 
       this.streets = grid.streets;
 
+      this.clearCanvas();
       this.drawStreets();
     });
+  }
+
+  clearCanvas() {
+    this.ctx!.fillStyle = '#fff';
+    this.ctx!.fillRect(0, 0, this.canvas!.width, this.canvas!.height);
   }
 
   drawStreets(): void {
@@ -63,17 +69,23 @@ export class CanvasComponent implements AfterViewInit, OnInit {
     });
   }
 
+  drawAgent(agent: Agent) {
+    this.ctx!.fillStyle = 'red';
+    this.ctx!.fillRect(agent.position.x * this.SCALE_FACTOR, agent.position.y * this.SCALE_FACTOR, this.SCALE_FACTOR, this.SCALE_FACTOR); // Draw a red square
+  }
 
   addAgent(): void {
     console.log('starting agent');
-    invoke('start_agent').then(response => {
-
-    });
     (async () => {
-      const unlistenAgent = await listen('move_agent', (event) => {
-        console.log('move agent', event);
+      const unlistenAgent = await listen<Agent>('move_agent', (event) => {
+        console.log('move agent', event.payload.position);
+
+        this.clearCanvas();
+        this.drawStreets();
+        this.drawAgent(event.payload)
       })
     })();
+    invoke('start_agent');
   }
 }
 

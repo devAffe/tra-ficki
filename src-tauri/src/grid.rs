@@ -1,5 +1,6 @@
 use rand::Rng;
 use serde::Serialize;
+use tauri::Position;
 
 #[derive(Serialize, Clone)]
 pub struct Grid {
@@ -53,7 +54,13 @@ pub struct Street {
 
 #[derive(Serialize, Clone)]
 pub struct Agent {
-    position: Point,
+    pub position: Point,
+}
+
+impl Agent {
+    pub fn go_to(&mut self, position: Point) {
+        self.position = position;
+    }
 }
 
 
