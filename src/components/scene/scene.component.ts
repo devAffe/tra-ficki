@@ -19,7 +19,7 @@ import { StageComponent } from '../stage/stage.component';
 })
 export class SceneComponent {
     pixiJsConfig = signal<Partial<ApplicationOptions>>({
-        backgroundColor: 'grey',
+        backgroundColor: '#ececec',
         height: 500,
     });
 }

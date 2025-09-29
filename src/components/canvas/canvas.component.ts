@@ -89,7 +89,7 @@ export class CanvasComponent implements AfterViewInit, OnInit {
   }
 }
 
-interface Grid {
+export interface Grid {
   width: number;
   height: number;
   streets: Street[];
@@ -99,9 +99,9 @@ export interface Point {
   x: number;
   y: number;
 }
-interface Street {
+export interface Street {
   points: Point[];
 }
-interface Agent {
+export interface Agent {
   position: Point;
 }

@@ -18,37 +18,6 @@ fn greet(name: &str) -> String {
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
-    tauri::Builder::default()
-        .plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![greet, get_grid, get_agents, start_agent])
-        .run(tauri::generate_context!())
-        .expect("error while running tauri application");
-}
-
-// #[tauri::command]
-// fn put_point_on_grid(coord: &str) -> Vec<Point> {
-//
-//     let parts: Vec<&str> = coord.split(".").collect();
-//     let (x, y) = {(
-//         parts[0].parse().unwrap(),
-//         parts[1].parse().unwrap()
-//     )};
-//
-//     let mut grid = GRID.lock().unwrap();
-//
-//     grid.put(x, y);
-//     println!("{}", grid);
-//     grid.clone().points
-// }
-
-// fn populate_grid(amount: i32) {
-//     let mut grid = Grid::new(10, 10);
-//     grid.populate_rng(amount);
-//     println!("{}", grid);
-// }
-
-#[tauri::command]
-fn get_grid() -> Grid {
     GRID.lock().unwrap().add_street(Street {
         points: vec![
             Point::new(1, 1),
@@ -108,6 +77,37 @@ fn get_grid() -> Grid {
         ]
     });
 
+    tauri::Builder::default()
+        .plugin(tauri_plugin_opener::init())
+        .invoke_handler(tauri::generate_handler![greet, get_grid, get_agents, start_agent])
+        .run(tauri::generate_context!())
+        .expect("error while running tauri application");
+}
+
+// #[tauri::command]
+// fn put_point_on_grid(coord: &str) -> Vec<Point> {
+//
+//     let parts: Vec<&str> = coord.split(".").collect();
+//     let (x, y) = {(
+//         parts[0].parse().unwrap(),
+//         parts[1].parse().unwrap()
+//     )};
+//
+//     let mut grid = GRID.lock().unwrap();
+//
+//     grid.put(x, y);
+//     println!("{}", grid);
+//     grid.clone().points
+// }
+
+// fn populate_grid(amount: i32) {
+//     let mut grid = Grid::new(10, 10);
+//     grid.populate_rng(amount);
+//     println!("{}", grid);
+// }
+
+#[tauri::command]
+fn get_grid() -> Grid {
     GRID.lock().unwrap().clone()
 }
 

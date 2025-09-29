@@ -1,6 +1,8 @@
 import { ChangeDetectionStrategy, Component, CUSTOM_ELEMENTS_SCHEMA, inject, signal } from '@angular/core';
 import { injectAutoEffect, PixiComponent, PixiContainer } from '@klerick/ng-pixijs';
-import { Application, Container, Graphics, Texture} from 'pixi.js';
+import { Application, Container, Graphics, Texture } from 'pixi.js';
+import {invoke} from "@tauri-apps/api/core";
+import {Grid, Point, Street} from "../canvas/canvas.component";
 
 @PixiContainer(true)
 @Component({
@@ -34,28 +36,71 @@ export class StageComponent extends PixiComponent<Container>{
         })
         this.show = true
 
+        invoke<Grid>("get_grid").then(grid => {
+            console.log('stage get grid', grid)
+            this.streets = grid.streets;
+            this.streetTexture.set(this.application.renderer.generateTexture(
+                this.generateStreetsTexture(this.streets)
+            ));
+        })
+
+    }
+
+    private streets: Street[] = [];
+
+    streetTextureSignal = signal<Graphics | null>(null);
+    // protected streetTexture = this.streetTextureSignal();
+    protected streetTexture = signal<Texture | undefined>(undefined);
+
+    generateStreetTexture(street: Street) {
+        let streetTexture = new Graphics();
+        street.points.forEach((point, index) => {
+            if (index == 0) {
+                streetTexture.moveTo(point.x, point.y);
+            } else {
+                streetTexture.lineTo(point.x, point.y);
+            }
+            streetTexture.stroke({ width: 2, color: '#000000' });
+        })
+        return streetTexture;
+    }
+
+    generateStreetsTexture(streets: Street[]) {
+        let streetTexture = new Graphics();
+        streets.forEach(street => {
+            street.points.forEach((point, index) => {
+                if (index == 0) {
+                    streetTexture.moveTo(point.x, point.y);
+                } else {
+                    streetTexture.lineTo(point.x, point.y);
+                }
+            })
+        })
+        streetTexture.stroke({ width: 2, color: '#000000' });
+        return streetTexture;
     }
 
     onRender(){
-        let rectXPosition = this.rectXPosition()
-        if (this.direction === 'right') {
-            rectXPosition += 0.5;
-
-            if (rectXPosition > 100) {
-                this.direction = 'left'
-            }
-        }
-
-        if (this.direction === 'left') {
-            rectXPosition -= 0.5;
-
-            if (rectXPosition < 20) {
-                this.direction = 'right'
-            }
-        }
-
-        this.rectXPosition.set(
-            rectXPosition
-        )
+        // this.streetTextureSignal.set(this.generateStreetTexture(this.streets[0]));
+        // let rectXPosition = this.rectXPosition()
+        // if (this.direction === 'right') {
+        //     rectXPosition += 0.5;
+        //
+        //     if (rectXPosition > 100) {
+        //         this.direction = 'left'
+        //     }
+        // }
+        //
+        // if (this.direction === 'left') {
+        //     rectXPosition -= 0.5;
+        //
+        //     if (rectXPosition < 20) {
+        //         this.direction = 'right'
+        //     }
+        // }
+        //
+        // this.rectXPosition.set(
+        //     rectXPosition
+        // )
     }
 }
