@@ -2,10 +2,11 @@ import {Component, inject} from "@angular/core";
 import { RouterOutlet } from "@angular/router";
 import { invoke } from "@tauri-apps/api/core";
 import {CanvasComponent} from "../components/canvas/canvas.component";
+import {SceneComponent} from "../components/scene/scene.component";
 
 @Component({
   selector: "app-root",
-  imports: [RouterOutlet, CanvasComponent],
+  imports: [RouterOutlet, CanvasComponent, SceneComponent],
   templateUrl: "./app.component.html",
   styleUrl: "./app.component.css",
 })
