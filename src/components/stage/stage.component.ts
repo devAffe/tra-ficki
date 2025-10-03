@@ -52,18 +52,18 @@ export class StageComponent extends PixiComponent<Container>{
     // protected streetTexture = this.streetTextureSignal();
     protected streetTexture = signal<Texture | undefined>(undefined);
 
-    generateStreetTexture(street: Street) {
-        let streetTexture = new Graphics();
-        street.points.forEach((point, index) => {
-            if (index == 0) {
-                streetTexture.moveTo(point.x, point.y);
-            } else {
-                streetTexture.lineTo(point.x, point.y);
-            }
-            streetTexture.stroke({ width: 2, color: '#000000' });
-        })
-        return streetTexture;
-    }
+    // generateStreetTexture(street: Street) {
+    //     let streetTexture = new Graphics();
+    //     street.points.forEach((point, index) => {
+    //         if (index == 0) {
+    //             streetTexture.moveTo(point.x, point.y);
+    //         } else {
+    //             streetTexture.lineTo(point.x, point.y);
+    //         }
+    //         streetTexture.stroke({ width: 2, color: '#000000' });
+    //     })
+    //     return streetTexture;
+    // }
 
     generateStreetsTexture(streets: Street[]) {
         let streetTexture = new Graphics();

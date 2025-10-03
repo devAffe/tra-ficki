@@ -13,8 +13,11 @@
     "windows": [
       {
         "title": "tra-ficki",
+        "x": 4110,
+        "y": 1730,
         "width": 800,
-        "height": 800
+        "height": 800,
+        "focus": false
       }
     ],
     "security": {
