@@ -1,4 +1,5 @@
 mod grid;
+mod osm;
 
 use grid::Grid;
 use grid::Point;
@@ -19,6 +20,8 @@ fn greet(name: &str) -> String {
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+
+
     // GRID.lock().unwrap().add_street(
     let mut street1 = Street::new();
     let mut street2 = Street::new();

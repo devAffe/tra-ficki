@@ -1,0 +1,1716 @@
+{
+    "version": 0.6,
+    "generator": "Overpass API 0.7.62.8 e802775f",
+    "osm3s": {
+        "timestamp_osm_base": "2025-10-04T05:39:58Z",
+        "timestamp_areas_base": "2025-10-03T21:36:56Z",
+        "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+    },
+    "elements": [
+        {
+            "type": "way",
+            "id": 18953893,
+            "bounds": {
+                "minlat": 51.2859786,
+                "minlon": 12.410535,
+                "maxlat": 51.286153,
+                "maxlon": 12.4109599
+            },
+            "nodes": [
+                768128165,
+                196186854,
+                196186855,
+                196186857,
+                768128174
+            ],
+            "geometry": [
+                {
+                    "lat": 51.286153,
+                    "lon": 12.4106225
+                },
+                {
+                    "lat": 51.2859975,
+                    "lon": 12.410535
+                },
+                {
+                    "lat": 51.2859786,
+                    "lon": 12.4106548
+                },
+                {
+                    "lat": 51.2859841,
+                    "lon": 12.4107837
+                },
+                {
+                    "lat": 51.2860011,
+                    "lon": 12.4109599
+                }
+            ],
+            "tags": {
+                "highway": "residential",
+                "lit": "yes",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "no",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 37745677,
+            "bounds": {
+                "minlat": 51.2855548,
+                "minlon": 12.4251657,
+                "maxlat": 51.2860089,
+                "maxlon": 12.4294902
+            },
+            "nodes": [
+                7881858509,
+                7881858507,
+                19814346,
+                7928737679,
+                7881858531,
+                3858989499
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2855548,
+                    "lon": 12.4251657
+                },
+                {
+                    "lat": 51.2855888,
+                    "lon": 12.4254824
+                },
+                {
+                    "lat": 51.285599,
+                    "lon": 12.4255782
+                },
+                {
+                    "lat": 51.2859873,
+                    "lon": 12.4292704
+                },
+                {
+                    "lat": 51.2860018,
+                    "lon": 12.4293833
+                },
+                {
+                    "lat": 51.2860089,
+                    "lon": 12.4294902
+                }
+            ],
+            "tags": {
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "name:ja": "\u30e9\u30a4\u30cd\u901a\u308a",
+                "sidewalk:both": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 61589203,
+            "bounds": {
+                "minlat": 51.2860011,
+                "minlon": 12.4106225,
+                "maxlat": 51.286153,
+                "maxlon": 12.4109599
+            },
+            "nodes": [
+                768128165,
+                768128219,
+                768128174
+            ],
+            "geometry": [
+                {
+                    "lat": 51.286153,
+                    "lon": 12.4106225
+                },
+                {
+                    "lat": 51.2860845,
+                    "lon": 12.4107599
+                },
+                {
+                    "lat": 51.2860011,
+                    "lon": 12.4109599
+                }
+            ],
+            "tags": {
+                "highway": "residential",
+                "lit": "yes",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "no",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 103024937,
+            "bounds": {
+                "minlat": 51.2869491,
+                "minlon": 12.3993459,
+                "maxlat": 51.287247,
+                "maxlon": 12.4010741
+            },
+            "nodes": [
+                1189617403,
+                1189617449,
+                2680719292,
+                2680719293,
+                1189617416
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2870757,
+                    "lon": 12.4010741
+                },
+                {
+                    "lat": 51.2869491,
+                    "lon": 12.4010502
+                },
+                {
+                    "lat": 51.287043,
+                    "lon": 12.4002079
+                },
+                {
+                    "lat": 51.2871382,
+                    "lon": 12.3993459
+                },
+                {
+                    "lat": 51.287247,
+                    "lon": 12.3993788
+                }
+            ],
+            "tags": {
+                "highway": "service",
+                "name": "Leinestra\u00dfe",
+                "surface": "paving_stones"
+            }
+        },
+        {
+            "type": "way",
+            "id": 262404874,
+            "bounds": {
+                "minlat": 51.2871382,
+                "minlon": 12.3990384,
+                "maxlat": 51.2871709,
+                "maxlon": 12.3993459
+            },
+            "nodes": [
+                1189617452,
+                2680719293
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2871709,
+                    "lon": 12.3990384
+                },
+                {
+                    "lat": 51.2871382,
+                    "lon": 12.3993459
+                }
+            ],
+            "tags": {
+                "highway": "service",
+                "name": "Leinestra\u00dfe",
+                "surface": "paving_stones"
+            }
+        },
+        {
+            "type": "way",
+            "id": 262404875,
+            "bounds": {
+                "minlat": 51.287043,
+                "minlon": 12.4002079,
+                "maxlat": 51.2871584,
+                "maxlon": 12.4002356
+            },
+            "nodes": [
+                1189617456,
+                2680719292
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2871584,
+                    "lon": 12.4002356
+                },
+                {
+                    "lat": 51.287043,
+                    "lon": 12.4002079
+                }
+            ],
+            "tags": {
+                "highway": "service",
+                "name": "Leinestra\u00dfe",
+                "surface": "paving_stones"
+            }
+        },
+        {
+            "type": "way",
+            "id": 288083552,
+            "bounds": {
+                "minlat": 51.2847279,
+                "minlon": 12.4166809,
+                "maxlat": 51.285455,
+                "maxlon": 12.4242424
+            },
+            "nodes": [
+                6600883960,
+                7928737684,
+                7928882185,
+                7928882186,
+                7928882187,
+                7928882188,
+                371545847,
+                7928882190,
+                7928737683,
+                7928737682,
+                361108378,
+                6600883981
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2847279,
+                    "lon": 12.4166809
+                },
+                {
+                    "lat": 51.2847441,
+                    "lon": 12.4172301
+                },
+                {
+                    "lat": 51.2847807,
+                    "lon": 12.417768
+                },
+                {
+                    "lat": 51.2848726,
+                    "lon": 12.4187672
+                },
+                {
+                    "lat": 51.2848973,
+                    "lon": 12.4189994
+                },
+                {
+                    "lat": 51.2849343,
+                    "lon": 12.4193535
+                },
+                {
+                    "lat": 51.2851215,
+                    "lon": 12.4211001
+                },
+                {
+                    "lat": 51.2851274,
+                    "lon": 12.4211519
+                },
+                {
+                    "lat": 51.2853109,
+                    "lon": 12.4228843
+                },
+                {
+                    "lat": 51.2853536,
+                    "lon": 12.4232697
+                },
+                {
+                    "lat": 51.2853778,
+                    "lon": 12.4234924
+                },
+                {
+                    "lat": 51.285455,
+                    "lon": 12.4242424
+                }
+            ],
+            "tags": {
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 338879713,
+            "bounds": {
+                "minlat": 51.2873672,
+                "minlon": 12.3968629,
+                "maxlat": 51.2873805,
+                "maxlon": 12.3978571
+            },
+            "nodes": [
+                19814419,
+                316292972,
+                732924409
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2873805,
+                    "lon": 12.3968629
+                },
+                {
+                    "lat": 51.2873771,
+                    "lon": 12.397063
+                },
+                {
+                    "lat": 51.2873672,
+                    "lon": 12.3978571
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "50",
+                "maxspeed:hgv:conditional": "30 @ (22:00-06:00)",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "right",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 431341990,
+            "bounds": {
+                "minlat": 51.285455,
+                "minlon": 12.4242424,
+                "maxlat": 51.2855548,
+                "maxlon": 12.4251657
+            },
+            "nodes": [
+                7881858509,
+                7881858510,
+                6600883981
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2855548,
+                    "lon": 12.4251657
+                },
+                {
+                    "lat": 51.2855076,
+                    "lon": 12.4247286
+                },
+                {
+                    "lat": 51.285455,
+                    "lon": 12.4242424
+                }
+            ],
+            "tags": {
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 829775539,
+            "bounds": {
+                "minlat": 51.287247,
+                "minlon": 12.3985109,
+                "maxlat": 51.2873546,
+                "maxlon": 12.3993788
+            },
+            "nodes": [
+                19814836,
+                3912566358,
+                8238770985,
+                1189617416
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2873546,
+                    "lon": 12.3985109
+                },
+                {
+                    "lat": 51.2873314,
+                    "lon": 12.3987085
+                },
+                {
+                    "lat": 51.2872668,
+                    "lon": 12.3992212
+                },
+                {
+                    "lat": 51.287247,
+                    "lon": 12.3993788
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "right",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 829775540,
+            "bounds": {
+                "minlat": 51.2873805,
+                "minlon": 12.3963384,
+                "maxlat": 51.2873992,
+                "maxlon": 12.3968629
+            },
+            "nodes": [
+                21715363,
+                8238770950,
+                19814419
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2873992,
+                    "lon": 12.3963384
+                },
+                {
+                    "lat": 51.2873914,
+                    "lon": 12.3965438
+                },
+                {
+                    "lat": 51.2873805,
+                    "lon": 12.3968629
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "50",
+                "maxspeed:hgv:conditional": "30 @ (22:00-06:00)",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "both",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 829775545,
+            "bounds": {
+                "minlat": 51.286672,
+                "minlon": 12.407332,
+                "maxlat": 51.2866756,
+                "maxlon": 12.4073763
+            },
+            "nodes": [
+                19814828,
+                2705278709
+            ],
+            "geometry": [
+                {
+                    "lat": 51.286672,
+                    "lon": 12.407332
+                },
+                {
+                    "lat": 51.2866756,
+                    "lon": 12.4073763
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk:left": "no",
+                "sidewalk:right": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 829775549,
+            "bounds": {
+                "minlat": 51.2868376,
+                "minlon": 12.4025731,
+                "maxlat": 51.2868764,
+                "maxlon": 12.4032453
+            },
+            "nodes": [
+                19814878,
+                7744557644
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2868764,
+                    "lon": 12.4025731
+                },
+                {
+                    "lat": 51.2868376,
+                    "lon": 12.4032453
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "lit": "yes",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 830933409,
+            "bounds": {
+                "minlat": 51.2870757,
+                "minlon": 12.3993788,
+                "maxlat": 51.287247,
+                "maxlon": 12.4010741
+            },
+            "nodes": [
+                1189617416,
+                1189617456,
+                8238770993,
+                1189617403
+            ],
+            "geometry": [
+                {
+                    "lat": 51.287247,
+                    "lon": 12.3993788
+                },
+                {
+                    "lat": 51.2871584,
+                    "lon": 12.4002356
+                },
+                {
+                    "lat": 51.2870828,
+                    "lon": 12.401002
+                },
+                {
+                    "lat": 51.2870757,
+                    "lon": 12.4010741
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "right",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 830933410,
+            "bounds": {
+                "minlat": 51.2869505,
+                "minlon": 12.4010741,
+                "maxlat": 51.2870757,
+                "maxlon": 12.4020069
+            },
+            "nodes": [
+                1189617403,
+                8238770951,
+                19814537
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2870757,
+                    "lon": 12.4010741
+                },
+                {
+                    "lat": 51.2870445,
+                    "lon": 12.4013697
+                },
+                {
+                    "lat": 51.2869505,
+                    "lon": 12.4020069
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "right",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 830933411,
+            "bounds": {
+                "minlat": 51.2866308,
+                "minlon": 12.405515,
+                "maxlat": 51.2866701,
+                "maxlon": 12.4060549
+            },
+            "nodes": [
+                7744557641,
+                19814343
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2866701,
+                    "lon": 12.405515
+                },
+                {
+                    "lat": 51.2866308,
+                    "lon": 12.4060549
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 830933412,
+            "bounds": {
+                "minlat": 51.2866268,
+                "minlon": 12.4063118,
+                "maxlat": 51.286672,
+                "maxlon": 12.407332
+            },
+            "nodes": [
+                11240517028,
+                1327226380,
+                3068714851,
+                7890127549,
+                19814828
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2866268,
+                    "lon": 12.4063118
+                },
+                {
+                    "lat": 51.2866268,
+                    "lon": 12.406488
+                },
+                {
+                    "lat": 51.2866372,
+                    "lon": 12.4066831
+                },
+                {
+                    "lat": 51.2866503,
+                    "lon": 12.4069276
+                },
+                {
+                    "lat": 51.286672,
+                    "lon": 12.407332
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk:left": "no",
+                "sidewalk:right": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 830933413,
+            "bounds": {
+                "minlat": 51.2866824,
+                "minlon": 12.4074615,
+                "maxlat": 51.2867541,
+                "maxlon": 12.4084842
+            },
+            "nodes": [
+                11240506599,
+                2916242141,
+                11240506600
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2867541,
+                    "lon": 12.4084842
+                },
+                {
+                    "lat": 51.2867056,
+                    "lon": 12.407751
+                },
+                {
+                    "lat": 51.2866824,
+                    "lon": 12.4074615
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk:left": "separate",
+                "sidewalk:right": "no",
+                "smoothness": "excellent",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 831237329,
+            "bounds": {
+                "minlat": 51.2866701,
+                "minlon": 12.4032453,
+                "maxlat": 51.2868376,
+                "maxlon": 12.405515
+            },
+            "nodes": [
+                7744557644,
+                196096821,
+                196097605,
+                1327226381,
+                7744557641
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2868376,
+                    "lon": 12.4032453
+                },
+                {
+                    "lat": 51.2868199,
+                    "lon": 12.4034595
+                },
+                {
+                    "lat": 51.2867246,
+                    "lon": 12.4047844
+                },
+                {
+                    "lat": 51.2867086,
+                    "lon": 12.404986
+                },
+                {
+                    "lat": 51.2866701,
+                    "lon": 12.405515
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "lit": "yes",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 831237381,
+            "bounds": {
+                "minlat": 51.287392,
+                "minlon": 12.3937155,
+                "maxlat": 51.2874443,
+                "maxlon": 12.3957337
+            },
+            "nodes": [
+                11824660026,
+                3912566359,
+                9114050363,
+                19814755,
+                19815078,
+                986826070,
+                7762079295
+            ],
+            "geometry": [
+                {
+                    "lat": 51.287392,
+                    "lon": 12.3937155
+                },
+                {
+                    "lat": 51.287397,
+                    "lon": 12.3937889
+                },
+                {
+                    "lat": 51.2874057,
+                    "lon": 12.3939046
+                },
+                {
+                    "lat": 51.2874376,
+                    "lon": 12.3943276
+                },
+                {
+                    "lat": 51.2874443,
+                    "lon": 12.3947229
+                },
+                {
+                    "lat": 51.2874385,
+                    "lon": 12.3951638
+                },
+                {
+                    "lat": 51.2874234,
+                    "lon": 12.3957337
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "both",
+                "sidewalk:both:surface": "asphalt",
+                "smoothness": "excellent",
+                "source:width": "ARCore",
+                "surface": "asphalt",
+                "width": "9.2"
+            }
+        },
+        {
+            "type": "way",
+            "id": 835051849,
+            "bounds": {
+                "minlat": 51.2873992,
+                "minlon": 12.3962873,
+                "maxlat": 51.2874013,
+                "maxlon": 12.3963384
+            },
+            "nodes": [
+                4304965536,
+                21715363
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2874013,
+                    "lon": 12.3962873
+                },
+                {
+                    "lat": 51.2873992,
+                    "lon": 12.3963384
+                }
+            ],
+            "tags": {
+                "cycleway:both": "no",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "both",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 835051852,
+            "bounds": {
+                "minlat": 51.2874013,
+                "minlon": 12.3957337,
+                "maxlat": 51.2874234,
+                "maxlon": 12.3962873
+            },
+            "nodes": [
+                7762079295,
+                4304965536
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2874234,
+                    "lon": 12.3957337
+                },
+                {
+                    "lat": 51.2874013,
+                    "lon": 12.3962873
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "both",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 842482442,
+            "bounds": {
+                "minlat": 51.2868764,
+                "minlon": 12.4020069,
+                "maxlat": 51.2869505,
+                "maxlon": 12.4025731
+            },
+            "nodes": [
+                19814537,
+                11824660024,
+                3912566357,
+                19814878
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2869505,
+                    "lon": 12.4020069
+                },
+                {
+                    "lat": 51.286918,
+                    "lon": 12.4022423
+                },
+                {
+                    "lat": 51.2868956,
+                    "lon": 12.4024047
+                },
+                {
+                    "lat": 51.2868764,
+                    "lon": 12.4025731
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "right",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 845490852,
+            "bounds": {
+                "minlat": 51.285502,
+                "minlon": 12.4095136,
+                "maxlat": 51.2868245,
+                "maxlon": 12.4120257
+            },
+            "nodes": [
+                19814255,
+                7410521713,
+                19815718,
+                19814911,
+                7410521715,
+                2282684336,
+                3809133897,
+                19814703,
+                1201579277,
+                2916242138,
+                19814300,
+                2392743652,
+                1201579292,
+                19815739,
+                2916242139,
+                19814983,
+                7410521704,
+                1201579306,
+                2916242142,
+                19814692,
+                2916242143,
+                19815835
+            ],
+            "geometry": [
+                {
+                    "lat": 51.285502,
+                    "lon": 12.4120257
+                },
+                {
+                    "lat": 51.2855377,
+                    "lon": 12.4119927
+                },
+                {
+                    "lat": 51.2856317,
+                    "lon": 12.4119056
+                },
+                {
+                    "lat": 51.2857397,
+                    "lon": 12.4118159
+                },
+                {
+                    "lat": 51.2858763,
+                    "lon": 12.4117186
+                },
+                {
+                    "lat": 51.2858892,
+                    "lon": 12.4117094
+                },
+                {
+                    "lat": 51.2860361,
+                    "lon": 12.4116365
+                },
+                {
+                    "lat": 51.2860957,
+                    "lon": 12.411608
+                },
+                {
+                    "lat": 51.2862354,
+                    "lon": 12.4115303
+                },
+                {
+                    "lat": 51.2863063,
+                    "lon": 12.4114743
+                },
+                {
+                    "lat": 51.2863738,
+                    "lon": 12.4114047
+                },
+                {
+                    "lat": 51.2864145,
+                    "lon": 12.4113464
+                },
+                {
+                    "lat": 51.2864705,
+                    "lon": 12.4112322
+                },
+                {
+                    "lat": 51.286545,
+                    "lon": 12.4110294
+                },
+                {
+                    "lat": 51.2866046,
+                    "lon": 12.410823
+                },
+                {
+                    "lat": 51.2866605,
+                    "lon": 12.4106046
+                },
+                {
+                    "lat": 51.2867445,
+                    "lon": 12.410231
+                },
+                {
+                    "lat": 51.2867545,
+                    "lon": 12.4101864
+                },
+                {
+                    "lat": 51.2867868,
+                    "lon": 12.4100318
+                },
+                {
+                    "lat": 51.2868048,
+                    "lon": 12.4098818
+                },
+                {
+                    "lat": 51.286821,
+                    "lon": 12.409696
+                },
+                {
+                    "lat": 51.2868245,
+                    "lon": 12.4095136
+                }
+            ],
+            "tags": {
+                "cycleway:both": "no",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "both",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 846130035,
+            "bounds": {
+                "minlat": 51.2873546,
+                "minlon": 12.3978571,
+                "maxlat": 51.2873672,
+                "maxlon": 12.3985109
+            },
+            "nodes": [
+                732924409,
+                12378838379,
+                8238770998,
+                19814836
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2873672,
+                    "lon": 12.3978571
+                },
+                {
+                    "lat": 51.2873669,
+                    "lon": 12.3979507
+                },
+                {
+                    "lat": 51.2873653,
+                    "lon": 12.3983717
+                },
+                {
+                    "lat": 51.2873546,
+                    "lon": 12.3985109
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "right",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 850493857,
+            "bounds": {
+                "minlat": 51.2847117,
+                "minlon": 12.4130189,
+                "maxlat": 51.2849516,
+                "maxlon": 12.4166809
+            },
+            "nodes": [
+                6600883960,
+                371662906,
+                19814643,
+                1189972831,
+                429453948,
+                2092917983,
+                429453946,
+                19814915,
+                1201579273,
+                19815756,
+                2916242136,
+                19814263,
+                2667647995,
+                2916242137,
+                19814627
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2847279,
+                    "lon": 12.4166809
+                },
+                {
+                    "lat": 51.2847271,
+                    "lon": 12.4166549
+                },
+                {
+                    "lat": 51.2847149,
+                    "lon": 12.4156935
+                },
+                {
+                    "lat": 51.2847124,
+                    "lon": 12.4153281
+                },
+                {
+                    "lat": 51.2847117,
+                    "lon": 12.4152284
+                },
+                {
+                    "lat": 51.2847125,
+                    "lon": 12.4150221
+                },
+                {
+                    "lat": 51.2847128,
+                    "lon": 12.4149478
+                },
+                {
+                    "lat": 51.2847148,
+                    "lon": 12.4145833
+                },
+                {
+                    "lat": 51.2847214,
+                    "lon": 12.4142754
+                },
+                {
+                    "lat": 51.2847568,
+                    "lon": 12.4138577
+                },
+                {
+                    "lat": 51.2847899,
+                    "lon": 12.4136304
+                },
+                {
+                    "lat": 51.2848334,
+                    "lon": 12.4134137
+                },
+                {
+                    "lat": 51.284883,
+                    "lon": 12.4132348
+                },
+                {
+                    "lat": 51.2849108,
+                    "lon": 12.4131293
+                },
+                {
+                    "lat": 51.2849516,
+                    "lon": 12.4130189
+                }
+            ],
+            "tags": {
+                "cycleway:left": "separate",
+                "cycleway:right": "no",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 886038166,
+            "bounds": {
+                "minlat": 51.2851652,
+                "minlon": 12.4120257,
+                "maxlat": 51.285502,
+                "maxlon": 12.4125199
+            },
+            "nodes": [
+                19814896,
+                1201579253,
+                19814255
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2851652,
+                    "lon": 12.4125199
+                },
+                {
+                    "lat": 51.2852697,
+                    "lon": 12.4123396
+                },
+                {
+                    "lat": 51.285502,
+                    "lon": 12.4120257
+                }
+            ],
+            "tags": {
+                "cycleway:left": "separate",
+                "cycleway:right": "no",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk:left": "separate",
+                "sidewalk:right": "yes",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 886038168,
+            "bounds": {
+                "minlat": 51.2849516,
+                "minlon": 12.4125199,
+                "maxlat": 51.2851652,
+                "maxlon": 12.4130189
+            },
+            "nodes": [
+                19814627,
+                1201579308,
+                19814896
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2849516,
+                    "lon": 12.4130189
+                },
+                {
+                    "lat": 51.285049,
+                    "lon": 12.4127712
+                },
+                {
+                    "lat": 51.2851652,
+                    "lon": 12.4125199
+                }
+            ],
+            "tags": {
+                "cycleway:left": "separate",
+                "cycleway:right": "no",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 886038169,
+            "bounds": {
+                "minlat": 51.2866605,
+                "minlon": 12.4106046,
+                "maxlat": 51.2870962,
+                "maxlon": 12.410918
+            },
+            "nodes": [
+                2427157145,
+                19814983
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2870962,
+                    "lon": 12.410918
+                },
+                {
+                    "lat": 51.2866605,
+                    "lon": 12.4106046
+                }
+            ],
+            "tags": {
+                "highway": "residential",
+                "lit": "yes",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "no",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 886038170,
+            "bounds": {
+                "minlat": 51.2860011,
+                "minlon": 12.4109599,
+                "maxlat": 51.2860957,
+                "maxlon": 12.411608
+            },
+            "nodes": [
+                768128174,
+                7410521707,
+                19814703
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2860011,
+                    "lon": 12.4109599
+                },
+                {
+                    "lat": 51.2860163,
+                    "lon": 12.4110643
+                },
+                {
+                    "lat": 51.2860957,
+                    "lon": 12.411608
+                }
+            ],
+            "tags": {
+                "highway": "residential",
+                "lit": "yes",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "no",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 886038171,
+            "bounds": {
+                "minlat": 51.286153,
+                "minlon": 12.4105359,
+                "maxlat": 51.2866605,
+                "maxlon": 12.4106225
+            },
+            "nodes": [
+                19814983,
+                2427157117,
+                7410521706,
+                768128165
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2866605,
+                    "lon": 12.4106046
+                },
+                {
+                    "lat": 51.2865601,
+                    "lon": 12.4105359
+                },
+                {
+                    "lat": 51.2864236,
+                    "lon": 12.4105649
+                },
+                {
+                    "lat": 51.286153,
+                    "lon": 12.4106225
+                }
+            ],
+            "tags": {
+                "highway": "residential",
+                "lit": "yes",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "no",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1209429797,
+            "bounds": {
+                "minlat": 51.2867618,
+                "minlon": 12.4086001,
+                "maxlat": 51.2868245,
+                "maxlon": 12.4095136
+            },
+            "nodes": [
+                19815835,
+                1201579260,
+                4499078907,
+                19815625
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2868245,
+                    "lon": 12.4095136
+                },
+                {
+                    "lat": 51.2868204,
+                    "lon": 12.4091872
+                },
+                {
+                    "lat": 51.2867883,
+                    "lon": 12.4088009
+                },
+                {
+                    "lat": 51.2867618,
+                    "lon": 12.4086001
+                }
+            ],
+            "tags": {
+                "cycleway:both": "no",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "left",
+                "smoothness": "excellent",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1209430615,
+            "bounds": {
+                "minlat": 51.2872824,
+                "minlon": 12.3925938,
+                "maxlat": 51.287369,
+                "maxlon": 12.3933622
+            },
+            "nodes": [
+                7862759283,
+                7013855545,
+                19814138,
+                1189972691,
+                5779449114
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2872824,
+                    "lon": 12.3925938
+                },
+                {
+                    "lat": 51.2872867,
+                    "lon": 12.3926168
+                },
+                {
+                    "lat": 51.2873194,
+                    "lon": 12.3927844
+                },
+                {
+                    "lat": 51.2873338,
+                    "lon": 12.3928814
+                },
+                {
+                    "lat": 51.287369,
+                    "lon": 12.3933622
+                }
+            ],
+            "tags": {
+                "cycleway:both": "no",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "both",
+                "sidewalk:both:surface": "asphalt",
+                "smoothness": "excellent",
+                "source:width": "ARCore",
+                "surface": "asphalt",
+                "width": "7.5"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1213231965,
+            "bounds": {
+                "minlat": 51.2867541,
+                "minlon": 12.4084842,
+                "maxlat": 51.2867618,
+                "maxlon": 12.4086001
+            },
+            "nodes": [
+                19815625,
+                11240506599
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2867618,
+                    "lon": 12.4086001
+                },
+                {
+                    "lat": 51.2867541,
+                    "lon": 12.4084842
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "left",
+                "smoothness": "excellent",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1213231966,
+            "bounds": {
+                "minlat": 51.2866756,
+                "minlon": 12.4073763,
+                "maxlat": 51.2866824,
+                "maxlon": 12.4074615
+            },
+            "nodes": [
+                11240506600,
+                2705278709
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2866824,
+                    "lon": 12.4074615
+                },
+                {
+                    "lat": 51.2866756,
+                    "lon": 12.4073763
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk:left": "separate",
+                "sidewalk:right": "no",
+                "smoothness": "excellent",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1213232156,
+            "bounds": {
+                "minlat": 51.2866268,
+                "minlon": 12.4060549,
+                "maxlat": 51.2866308,
+                "maxlon": 12.4063118
+            },
+            "nodes": [
+                19814343,
+                12344496536,
+                11240517028
+            ],
+            "geometry": [
+                {
+                    "lat": 51.2866308,
+                    "lon": 12.4060549
+                },
+                {
+                    "lat": 51.2866268,
+                    "lon": 12.4062148
+                },
+                {
+                    "lat": 51.2866268,
+                    "lon": 12.4063118
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lanes": "2",
+                "maxspeed": "50",
+                "name": "Leinestra\u00dfe",
+                "sidewalk:left": "no",
+                "sidewalk:right": "separate",
+                "surface": "asphalt"
+            }
+        },
+        {
+            "type": "way",
+            "id": 1337710369,
+            "bounds": {
+                "minlat": 51.287369,
+                "minlon": 12.3933622,
+                "maxlat": 51.287392,
+                "maxlon": 12.3937155
+            },
+            "nodes": [
+                5779449114,
+                7888050626,
+                11824660026
+            ],
+            "geometry": [
+                {
+                    "lat": 51.287369,
+                    "lon": 12.3933622
+                },
+                {
+                    "lat": 51.2873712,
+                    "lon": 12.3934075
+                },
+                {
+                    "lat": 51.287392,
+                    "lon": 12.3937155
+                }
+            ],
+            "tags": {
+                "cycleway:both": "lane",
+                "cycleway:both:lane": "advisory",
+                "highway": "secondary",
+                "lane_markings": "no",
+                "lit": "yes",
+                "maxspeed": "30",
+                "name": "Leinestra\u00dfe",
+                "sidewalk": "both",
+                "sidewalk:both:surface": "asphalt",
+                "smoothness": "excellent",
+                "source:width": "ARCore",
+                "surface": "asphalt",
+                "width": "9.2"
+            }
+        }
+    ]
+}
