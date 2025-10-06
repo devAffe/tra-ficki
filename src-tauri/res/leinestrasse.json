@@ -1,0 +1,1904 @@
+{
+    "street_segments": {
+        "0": {
+            "id": 18953893,
+            "name": "Leinestra\u00dfe",
+            "from": 768128165,
+            "to": 768128174,
+            "prev": {
+                "key": 30,
+                "pos": 3
+            },
+            "next": {
+                "key": 29,
+                "pos": 0
+            },
+            "geometry": [
+                768128165,
+                196186854,
+                196186855,
+                196186857,
+                768128174
+            ],
+            "highway": "residential",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 48.31,
+            "len_segments_m": [
+                18.33,
+                8.59,
+                8.99,
+                12.4
+            ],
+            "tags": null
+        },
+        "1": {
+            "id": 37745677,
+            "name": "Leinestra\u00dfe",
+            "from": 7881858509,
+            "to": 3858989499,
+            "prev": {
+                "key": 8,
+                "pos": 0
+            },
+            "next": {
+                "key": null,
+                "pos": null
+            },
+            "geometry": [
+                7881858509,
+                7881858507,
+                19814346,
+                7928737679,
+                7881858531,
+                3858989499
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 304.99,
+            "len_segments_m": [
+                22.35,
+                6.76,
+                260.38,
+                8.02,
+                7.48
+            ],
+            "tags": null
+        },
+        "2": {
+            "id": 61589203,
+            "name": "Leinestra\u00dfe",
+            "from": 768128165,
+            "to": 768128174,
+            "prev": {
+                "key": 30,
+                "pos": 3
+            },
+            "next": {
+                "key": 29,
+                "pos": 0
+            },
+            "geometry": [
+                768128165,
+                768128219,
+                768128174
+            ],
+            "highway": "residential",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 28.94,
+            "len_segments_m": [
+                12.22,
+                16.72
+            ],
+            "tags": null
+        },
+        "3": {
+            "id": 103024937,
+            "name": "Leinestra\u00dfe",
+            "from": 1189617403,
+            "to": 1189617416,
+            "prev": {
+                "key": 14,
+                "pos": 0
+            },
+            "next": {
+                "key": 13,
+                "pos": 0
+            },
+            "geometry": [
+                1189617403,
+                1189617449,
+                2680719292,
+                2680719293,
+                1189617416
+            ],
+            "highway": "service",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "paving_stones",
+            "len_m": 146.86,
+            "len_segments_m": [
+                14.18,
+                59.5,
+                60.87,
+                12.31
+            ],
+            "tags": null
+        },
+        "4": {
+            "id": 262404874,
+            "name": "Leinestra\u00dfe",
+            "from": 1189617452,
+            "to": 2680719293,
+            "prev": {
+                "key": null,
+                "pos": null
+            },
+            "next": {
+                "key": 3,
+                "pos": 3
+            },
+            "geometry": [
+                1189617452,
+                2680719293
+            ],
+            "highway": "service",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "paving_stones",
+            "len_m": 21.69,
+            "len_segments_m": [
+                21.69
+            ],
+            "tags": null
+        },
+        "5": {
+            "id": 262404875,
+            "name": "Leinestra\u00dfe",
+            "from": 1189617456,
+            "to": 2680719292,
+            "prev": {
+                "key": 13,
+                "pos": 1
+            },
+            "next": {
+                "key": 3,
+                "pos": 2
+            },
+            "geometry": [
+                1189617456,
+                2680719292
+            ],
+            "highway": "service",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "paving_stones",
+            "len_m": 12.98,
+            "len_segments_m": [
+                12.98
+            ],
+            "tags": null
+        },
+        "6": {
+            "id": 288083552,
+            "name": "Leinestra\u00dfe",
+            "from": 6600883960,
+            "to": 6600883981,
+            "prev": {
+                "key": 25,
+                "pos": 0
+            },
+            "next": {
+                "key": 8,
+                "pos": 2
+            },
+            "geometry": [
+                6600883960,
+                7928737684,
+                7928882185,
+                7928882186,
+                7928882187,
+                7928882188,
+                371545847,
+                7928882190,
+                7928737683,
+                7928737682,
+                361108378,
+                6600883981
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 532.36,
+            "len_segments_m": [
+                38.24,
+                37.63,
+                70.24,
+                16.38,
+                24.97,
+                123.24,
+                3.66,
+                122.2,
+                27.22,
+                15.72,
+                52.86
+            ],
+            "tags": null
+        },
+        "7": {
+            "id": 338879713,
+            "name": "Leinestra\u00dfe",
+            "from": 19814419,
+            "to": 732924409,
+            "prev": {
+                "key": 10,
+                "pos": 2
+            },
+            "next": {
+                "key": 24,
+                "pos": 0
+            },
+            "geometry": [
+                19814419,
+                316292972,
+                732924409
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 69.16,
+            "len_segments_m": [
+                13.92,
+                55.24
+            ],
+            "tags": null
+        },
+        "8": {
+            "id": 431341990,
+            "name": "Leinestra\u00dfe",
+            "from": 7881858509,
+            "to": 6600883981,
+            "prev": {
+                "key": 1,
+                "pos": 0
+            },
+            "next": {
+                "key": 6,
+                "pos": 11
+            },
+            "geometry": [
+                7881858509,
+                7881858510,
+                6600883981
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 65.17,
+            "len_segments_m": [
+                30.85,
+                34.32
+            ],
+            "tags": null
+        },
+        "9": {
+            "id": 829775539,
+            "name": "Leinestra\u00dfe",
+            "from": 19814836,
+            "to": 1189617416,
+            "prev": {
+                "key": 24,
+                "pos": 3
+            },
+            "next": {
+                "key": 13,
+                "pos": 0
+            },
+            "geometry": [
+                19814836,
+                3912566358,
+                8238770985,
+                1189617416
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 61.53,
+            "len_segments_m": [
+                13.98,
+                36.37,
+                11.18
+            ],
+            "tags": null
+        },
+        "10": {
+            "id": 829775540,
+            "name": "Leinestra\u00dfe",
+            "from": 21715363,
+            "to": 19814419,
+            "prev": {
+                "key": 20,
+                "pos": 1
+            },
+            "next": {
+                "key": 7,
+                "pos": 0
+            },
+            "geometry": [
+                21715363,
+                8238770950,
+                19814419
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 36.53,
+            "len_segments_m": [
+                14.31,
+                22.22
+            ],
+            "tags": null
+        },
+        "11": {
+            "id": 829775545,
+            "name": "Leinestra\u00dfe",
+            "from": 19814828,
+            "to": 2705278709,
+            "prev": {
+                "key": 16,
+                "pos": 4
+            },
+            "next": {
+                "key": 34,
+                "pos": 1
+            },
+            "geometry": [
+                19814828,
+                2705278709
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 3.11,
+            "len_segments_m": [
+                3.11
+            ],
+            "tags": null
+        },
+        "12": {
+            "id": 829775549,
+            "name": "Leinestra\u00dfe",
+            "from": 19814878,
+            "to": 7744557644,
+            "prev": {
+                "key": 22,
+                "pos": 3
+            },
+            "next": {
+                "key": 18,
+                "pos": 0
+            },
+            "geometry": [
+                19814878,
+                7744557644
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 46.95,
+            "len_segments_m": [
+                46.95
+            ],
+            "tags": null
+        },
+        "13": {
+            "id": 830933409,
+            "name": "Leinestra\u00dfe",
+            "from": 1189617416,
+            "to": 1189617403,
+            "prev": {
+                "key": 9,
+                "pos": 3
+            },
+            "next": {
+                "key": 14,
+                "pos": 0
+            },
+            "geometry": [
+                1189617416,
+                1189617456,
+                8238770993,
+                1189617403
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 119.43,
+            "len_segments_m": [
+                60.39,
+                53.96,
+                5.08
+            ],
+            "tags": null
+        },
+        "14": {
+            "id": 830933410,
+            "name": "Leinestra\u00dfe",
+            "from": 1189617403,
+            "to": 19814537,
+            "prev": {
+                "key": 13,
+                "pos": 3
+            },
+            "next": {
+                "key": 22,
+                "pos": 0
+            },
+            "geometry": [
+                1189617403,
+                8238770951,
+                19814537
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 66.38,
+            "len_segments_m": [
+                20.85,
+                45.53
+            ],
+            "tags": null
+        },
+        "15": {
+            "id": 830933411,
+            "name": "Leinestra\u00dfe",
+            "from": 7744557641,
+            "to": 19814343,
+            "prev": {
+                "key": 18,
+                "pos": 4
+            },
+            "next": {
+                "key": 35,
+                "pos": 0
+            },
+            "geometry": [
+                7744557641,
+                19814343
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 37.8,
+            "len_segments_m": [
+                37.8
+            ],
+            "tags": null
+        },
+        "16": {
+            "id": 830933412,
+            "name": "Leinestra\u00dfe",
+            "from": 11240517028,
+            "to": 19814828,
+            "prev": {
+                "key": 35,
+                "pos": 2
+            },
+            "next": {
+                "key": 11,
+                "pos": 0
+            },
+            "geometry": [
+                11240517028,
+                1327226380,
+                3068714851,
+                7890127549,
+                19814828
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 71.17,
+            "len_segments_m": [
+                12.25,
+                13.62,
+                17.07,
+                28.23
+            ],
+            "tags": null
+        },
+        "17": {
+            "id": 830933413,
+            "name": "Leinestra\u00dfe",
+            "from": 11240506599,
+            "to": 11240506600,
+            "prev": {
+                "key": 33,
+                "pos": 1
+            },
+            "next": {
+                "key": 34,
+                "pos": 0
+            },
+            "geometry": [
+                11240506599,
+                2916242141,
+                11240506600
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 71.57,
+            "len_segments_m": [
+                51.27,
+                20.3
+            ],
+            "tags": null
+        },
+        "18": {
+            "id": 831237329,
+            "name": "Leinestra\u00dfe",
+            "from": 7744557644,
+            "to": 7744557641,
+            "prev": {
+                "key": 12,
+                "pos": 1
+            },
+            "next": {
+                "key": 15,
+                "pos": 0
+            },
+            "geometry": [
+                7744557644,
+                196096821,
+                196097605,
+                1327226381,
+                7744557641
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 158.95,
+            "len_segments_m": [
+                15.03,
+                92.75,
+                14.13,
+                37.04
+            ],
+            "tags": null
+        },
+        "19": {
+            "id": 831237381,
+            "name": "Leinestra\u00dfe",
+            "from": 11824660026,
+            "to": 7762079295,
+            "prev": {
+                "key": 36,
+                "pos": 2
+            },
+            "next": {
+                "key": 21,
+                "pos": 0
+            },
+            "geometry": [
+                11824660026,
+                3912566359,
+                9114050363,
+                19814755,
+                19815078,
+                986826070,
+                7762079295
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 140.7,
+            "len_segments_m": [
+                5.13,
+                8.1,
+                29.63,
+                27.5,
+                30.67,
+                39.67
+            ],
+            "tags": null
+        },
+        "20": {
+            "id": 835051849,
+            "name": "Leinestra\u00dfe",
+            "from": 4304965536,
+            "to": 21715363,
+            "prev": {
+                "key": 21,
+                "pos": 1
+            },
+            "next": {
+                "key": 10,
+                "pos": 0
+            },
+            "geometry": [
+                4304965536,
+                21715363
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 3.56,
+            "len_segments_m": [
+                3.56
+            ],
+            "tags": null
+        },
+        "21": {
+            "id": 835051852,
+            "name": "Leinestra\u00dfe",
+            "from": 7762079295,
+            "to": 4304965536,
+            "prev": {
+                "key": 19,
+                "pos": 6
+            },
+            "next": {
+                "key": 20,
+                "pos": 0
+            },
+            "geometry": [
+                7762079295,
+                4304965536
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 38.58,
+            "len_segments_m": [
+                38.58
+            ],
+            "tags": null
+        },
+        "22": {
+            "id": 842482442,
+            "name": "Leinestra\u00dfe",
+            "from": 19814537,
+            "to": 19814878,
+            "prev": {
+                "key": 14,
+                "pos": 2
+            },
+            "next": {
+                "key": 12,
+                "pos": 0
+            },
+            "geometry": [
+                19814537,
+                11824660024,
+                3912566357,
+                19814878
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 40.23,
+            "len_segments_m": [
+                16.76,
+                11.57,
+                11.9
+            ],
+            "tags": null
+        },
+        "23": {
+            "id": 845490852,
+            "name": "Leinestra\u00dfe",
+            "from": 19814255,
+            "to": 19815835,
+            "prev": {
+                "key": 26,
+                "pos": 2
+            },
+            "next": {
+                "key": 31,
+                "pos": 0
+            },
+            "geometry": [
+                19814255,
+                7410521713,
+                19815718,
+                19814911,
+                7410521715,
+                2282684336,
+                3809133897,
+                19814703,
+                1201579277,
+                2916242138,
+                19814300,
+                2392743652,
+                1201579292,
+                19815739,
+                2916242139,
+                19814983,
+                7410521704,
+                1201579306,
+                2916242142,
+                19814692,
+                2916242143,
+                19815835
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 249.94,
+            "len_segments_m": [
+                4.59,
+                12.08,
+                13.53,
+                16.63,
+                1.57,
+                17.1,
+                6.92,
+                16.45,
+                8.79,
+                8.93,
+                6.08,
+                10.09,
+                16.36,
+                15.81,
+                16.41,
+                27.61,
+                3.29,
+                11.34,
+                10.62,
+                13.05,
+                12.69
+            ],
+            "tags": null
+        },
+        "24": {
+            "id": 846130035,
+            "name": "Leinestra\u00dfe",
+            "from": 732924409,
+            "to": 19814836,
+            "prev": {
+                "key": 7,
+                "pos": 2
+            },
+            "next": {
+                "key": 9,
+                "pos": 0
+            },
+            "geometry": [
+                732924409,
+                12378838379,
+                8238770998,
+                19814836
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 45.54,
+            "len_segments_m": [
+                6.51,
+                29.28,
+                9.75
+            ],
+            "tags": null
+        },
+        "25": {
+            "id": 850493857,
+            "name": "Leinestra\u00dfe",
+            "from": 6600883960,
+            "to": 19814627,
+            "prev": {
+                "key": 6,
+                "pos": 0
+            },
+            "next": {
+                "key": 27,
+                "pos": 0
+            },
+            "geometry": [
+                6600883960,
+                371662906,
+                19814643,
+                1189972831,
+                429453948,
+                2092917983,
+                429453946,
+                19814915,
+                1201579273,
+                19815756,
+                2916242136,
+                19814263,
+                2667647995,
+                2916242137,
+                19814627
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 259.2,
+            "len_segments_m": [
+                1.81,
+                66.88,
+                25.41,
+                6.93,
+                14.35,
+                5.17,
+                25.35,
+                21.43,
+                29.32,
+                16.23,
+                15.83,
+                13.61,
+                7.96,
+                8.92
+            ],
+            "tags": null
+        },
+        "26": {
+            "id": 886038166,
+            "name": "Leinestra\u00dfe",
+            "from": 19814896,
+            "to": 19814255,
+            "prev": {
+                "key": 27,
+                "pos": 2
+            },
+            "next": {
+                "key": 23,
+                "pos": 0
+            },
+            "geometry": [
+                19814896,
+                1201579253,
+                19814255
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 50.92,
+            "len_segments_m": [
+                17.1,
+                33.82
+            ],
+            "tags": null
+        },
+        "27": {
+            "id": 886038168,
+            "name": "Leinestra\u00dfe",
+            "from": 19814627,
+            "to": 19814896,
+            "prev": {
+                "key": 25,
+                "pos": 14
+            },
+            "next": {
+                "key": 26,
+                "pos": 0
+            },
+            "geometry": [
+                19814627,
+                1201579308,
+                19814896
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 42.08,
+            "len_segments_m": [
+                20.35,
+                21.73
+            ],
+            "tags": null
+        },
+        "28": {
+            "id": 886038169,
+            "name": "Leinestra\u00dfe",
+            "from": 2427157145,
+            "to": 19814983,
+            "prev": {
+                "key": null,
+                "pos": null
+            },
+            "next": {
+                "key": 30,
+                "pos": 0
+            },
+            "geometry": [
+                2427157145,
+                19814983
+            ],
+            "highway": "residential",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 53.12,
+            "len_segments_m": [
+                53.12
+            ],
+            "tags": null
+        },
+        "29": {
+            "id": 886038170,
+            "name": "Leinestra\u00dfe",
+            "from": 768128174,
+            "to": 19814703,
+            "prev": {
+                "key": 2,
+                "pos": 2
+            },
+            "next": {
+                "key": 23,
+                "pos": 7
+            },
+            "geometry": [
+                768128174,
+                7410521707,
+                19814703
+            ],
+            "highway": "residential",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 46.28,
+            "len_segments_m": [
+                7.45,
+                38.83
+            ],
+            "tags": null
+        },
+        "30": {
+            "id": 886038171,
+            "name": "Leinestra\u00dfe",
+            "from": 19814983,
+            "to": 768128165,
+            "prev": {
+                "key": 28,
+                "pos": 1
+            },
+            "next": {
+                "key": 2,
+                "pos": 0
+            },
+            "geometry": [
+                19814983,
+                2427157117,
+                7410521706,
+                768128165
+            ],
+            "highway": "residential",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 57.8,
+            "len_segments_m": [
+                12.14,
+                15.31,
+                30.35
+            ],
+            "tags": null
+        },
+        "31": {
+            "id": 1209429797,
+            "name": "Leinestra\u00dfe",
+            "from": 19815835,
+            "to": 19815625,
+            "prev": {
+                "key": 23,
+                "pos": 21
+            },
+            "next": {
+                "key": 33,
+                "pos": 0
+            },
+            "geometry": [
+                19815835,
+                1201579260,
+                4499078907,
+                19815625
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 64.07,
+            "len_segments_m": [
+                22.7,
+                27.1,
+                14.27
+            ],
+            "tags": null
+        },
+        "32": {
+            "id": 1209430615,
+            "name": "Leinestra\u00dfe",
+            "from": 7862759283,
+            "to": 5779449114,
+            "prev": {
+                "key": null,
+                "pos": null
+            },
+            "next": {
+                "key": 36,
+                "pos": 0
+            },
+            "geometry": [
+                7862759283,
+                7013855545,
+                19814138,
+                1189972691,
+                5779449114
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 54.47,
+            "len_segments_m": [
+                1.67,
+                12.21,
+                6.93,
+                33.66
+            ],
+            "tags": null
+        },
+        "33": {
+            "id": 1213231965,
+            "name": "Leinestra\u00dfe",
+            "from": 19815625,
+            "to": 11240506599,
+            "prev": {
+                "key": 31,
+                "pos": 3
+            },
+            "next": {
+                "key": 17,
+                "pos": 0
+            },
+            "geometry": [
+                19815625,
+                11240506599
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 8.11,
+            "len_segments_m": [
+                8.11
+            ],
+            "tags": null
+        },
+        "34": {
+            "id": 1213231966,
+            "name": "Leinestra\u00dfe",
+            "from": 11240506600,
+            "to": 2705278709,
+            "prev": {
+                "key": 17,
+                "pos": 2
+            },
+            "next": {
+                "key": 11,
+                "pos": 1
+            },
+            "geometry": [
+                11240506600,
+                2705278709
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 5.97,
+            "len_segments_m": [
+                5.97
+            ],
+            "tags": null
+        },
+        "35": {
+            "id": 1213232156,
+            "name": "Leinestra\u00dfe",
+            "from": 19814343,
+            "to": 11240517028,
+            "prev": {
+                "key": 15,
+                "pos": 1
+            },
+            "next": {
+                "key": 16,
+                "pos": 0
+            },
+            "geometry": [
+                19814343,
+                12344496536,
+                11240517028
+            ],
+            "highway": "secondary",
+            "maxspeed": 50,
+            "oneway": false,
+            "lanes": 2,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 17.88,
+            "len_segments_m": [
+                11.13,
+                6.75
+            ],
+            "tags": null
+        },
+        "36": {
+            "id": 1337710369,
+            "name": "Leinestra\u00dfe",
+            "from": 5779449114,
+            "to": 11824660026,
+            "prev": {
+                "key": 32,
+                "pos": 4
+            },
+            "next": {
+                "key": 19,
+                "pos": 0
+            },
+            "geometry": [
+                5779449114,
+                7888050626,
+                11824660026
+            ],
+            "highway": "secondary",
+            "maxspeed": 30,
+            "oneway": false,
+            "lanes": 1,
+            "lanes_f": null,
+            "lanes_b": null,
+            "turn_lanes": null,
+            "turn_lanes_f": null,
+            "turn_lanes_b": null,
+            "surface": "asphalt",
+            "len_m": 24.7,
+            "len_segments_m": [
+                3.16,
+                21.54
+            ],
+            "tags": null
+        }
+    },
+    "nodes": {
+        "768128165": {
+            "lat": 51.286153,
+            "lon": 12.4106225
+        },
+        "196186854": {
+            "lat": 51.2859975,
+            "lon": 12.410535
+        },
+        "196186855": {
+            "lat": 51.2859786,
+            "lon": 12.4106548
+        },
+        "196186857": {
+            "lat": 51.2859841,
+            "lon": 12.4107837
+        },
+        "768128174": {
+            "lat": 51.2860011,
+            "lon": 12.4109599
+        },
+        "7881858509": {
+            "lat": 51.2855548,
+            "lon": 12.4251657
+        },
+        "7881858507": {
+            "lat": 51.2855888,
+            "lon": 12.4254824
+        },
+        "19814346": {
+            "lat": 51.285599,
+            "lon": 12.4255782
+        },
+        "7928737679": {
+            "lat": 51.2859873,
+            "lon": 12.4292704
+        },
+        "7881858531": {
+            "lat": 51.2860018,
+            "lon": 12.4293833
+        },
+        "3858989499": {
+            "lat": 51.2860089,
+            "lon": 12.4294902
+        },
+        "768128219": {
+            "lat": 51.2860845,
+            "lon": 12.4107599
+        },
+        "1189617403": {
+            "lat": 51.2870757,
+            "lon": 12.4010741
+        },
+        "1189617449": {
+            "lat": 51.2869491,
+            "lon": 12.4010502
+        },
+        "2680719292": {
+            "lat": 51.287043,
+            "lon": 12.4002079
+        },
+        "2680719293": {
+            "lat": 51.2871382,
+            "lon": 12.3993459
+        },
+        "1189617416": {
+            "lat": 51.287247,
+            "lon": 12.3993788
+        },
+        "1189617452": {
+            "lat": 51.2871709,
+            "lon": 12.3990384
+        },
+        "1189617456": {
+            "lat": 51.2871584,
+            "lon": 12.4002356
+        },
+        "6600883960": {
+            "lat": 51.2847279,
+            "lon": 12.4166809
+        },
+        "7928737684": {
+            "lat": 51.2847441,
+            "lon": 12.4172301
+        },
+        "7928882185": {
+            "lat": 51.2847807,
+            "lon": 12.417768
+        },
+        "7928882186": {
+            "lat": 51.2848726,
+            "lon": 12.4187672
+        },
+        "7928882187": {
+            "lat": 51.2848973,
+            "lon": 12.4189994
+        },
+        "7928882188": {
+            "lat": 51.2849343,
+            "lon": 12.4193535
+        },
+        "371545847": {
+            "lat": 51.2851215,
+            "lon": 12.4211001
+        },
+        "7928882190": {
+            "lat": 51.2851274,
+            "lon": 12.4211519
+        },
+        "7928737683": {
+            "lat": 51.2853109,
+            "lon": 12.4228843
+        },
+        "7928737682": {
+            "lat": 51.2853536,
+            "lon": 12.4232697
+        },
+        "361108378": {
+            "lat": 51.2853778,
+            "lon": 12.4234924
+        },
+        "6600883981": {
+            "lat": 51.285455,
+            "lon": 12.4242424
+        },
+        "19814419": {
+            "lat": 51.2873805,
+            "lon": 12.3968629
+        },
+        "316292972": {
+            "lat": 51.2873771,
+            "lon": 12.397063
+        },
+        "732924409": {
+            "lat": 51.2873672,
+            "lon": 12.3978571
+        },
+        "7881858510": {
+            "lat": 51.2855076,
+            "lon": 12.4247286
+        },
+        "19814836": {
+            "lat": 51.2873546,
+            "lon": 12.3985109
+        },
+        "3912566358": {
+            "lat": 51.2873314,
+            "lon": 12.3987085
+        },
+        "8238770985": {
+            "lat": 51.2872668,
+            "lon": 12.3992212
+        },
+        "21715363": {
+            "lat": 51.2873992,
+            "lon": 12.3963384
+        },
+        "8238770950": {
+            "lat": 51.2873914,
+            "lon": 12.3965438
+        },
+        "19814828": {
+            "lat": 51.286672,
+            "lon": 12.407332
+        },
+        "2705278709": {
+            "lat": 51.2866756,
+            "lon": 12.4073763
+        },
+        "19814878": {
+            "lat": 51.2868764,
+            "lon": 12.4025731
+        },
+        "7744557644": {
+            "lat": 51.2868376,
+            "lon": 12.4032453
+        },
+        "8238770993": {
+            "lat": 51.2870828,
+            "lon": 12.401002
+        },
+        "8238770951": {
+            "lat": 51.2870445,
+            "lon": 12.4013697
+        },
+        "19814537": {
+            "lat": 51.2869505,
+            "lon": 12.4020069
+        },
+        "7744557641": {
+            "lat": 51.2866701,
+            "lon": 12.405515
+        },
+        "19814343": {
+            "lat": 51.2866308,
+            "lon": 12.4060549
+        },
+        "11240517028": {
+            "lat": 51.2866268,
+            "lon": 12.4063118
+        },
+        "1327226380": {
+            "lat": 51.2866268,
+            "lon": 12.406488
+        },
+        "3068714851": {
+            "lat": 51.2866372,
+            "lon": 12.4066831
+        },
+        "7890127549": {
+            "lat": 51.2866503,
+            "lon": 12.4069276
+        },
+        "11240506599": {
+            "lat": 51.2867541,
+            "lon": 12.4084842
+        },
+        "2916242141": {
+            "lat": 51.2867056,
+            "lon": 12.407751
+        },
+        "11240506600": {
+            "lat": 51.2866824,
+            "lon": 12.4074615
+        },
+        "196096821": {
+            "lat": 51.2868199,
+            "lon": 12.4034595
+        },
+        "196097605": {
+            "lat": 51.2867246,
+            "lon": 12.4047844
+        },
+        "1327226381": {
+            "lat": 51.2867086,
+            "lon": 12.404986
+        },
+        "11824660026": {
+            "lat": 51.287392,
+            "lon": 12.3937155
+        },
+        "3912566359": {
+            "lat": 51.287397,
+            "lon": 12.3937889
+        },
+        "9114050363": {
+            "lat": 51.2874057,
+            "lon": 12.3939046
+        },
+        "19814755": {
+            "lat": 51.2874376,
+            "lon": 12.3943276
+        },
+        "19815078": {
+            "lat": 51.2874443,
+            "lon": 12.3947229
+        },
+        "986826070": {
+            "lat": 51.2874385,
+            "lon": 12.3951638
+        },
+        "7762079295": {
+            "lat": 51.2874234,
+            "lon": 12.3957337
+        },
+        "4304965536": {
+            "lat": 51.2874013,
+            "lon": 12.3962873
+        },
+        "11824660024": {
+            "lat": 51.286918,
+            "lon": 12.4022423
+        },
+        "3912566357": {
+            "lat": 51.2868956,
+            "lon": 12.4024047
+        },
+        "19814255": {
+            "lat": 51.285502,
+            "lon": 12.4120257
+        },
+        "7410521713": {
+            "lat": 51.2855377,
+            "lon": 12.4119927
+        },
+        "19815718": {
+            "lat": 51.2856317,
+            "lon": 12.4119056
+        },
+        "19814911": {
+            "lat": 51.2857397,
+            "lon": 12.4118159
+        },
+        "7410521715": {
+            "lat": 51.2858763,
+            "lon": 12.4117186
+        },
+        "2282684336": {
+            "lat": 51.2858892,
+            "lon": 12.4117094
+        },
+        "3809133897": {
+            "lat": 51.2860361,
+            "lon": 12.4116365
+        },
+        "19814703": {
+            "lat": 51.2860957,
+            "lon": 12.411608
+        },
+        "1201579277": {
+            "lat": 51.2862354,
+            "lon": 12.4115303
+        },
+        "2916242138": {
+            "lat": 51.2863063,
+            "lon": 12.4114743
+        },
+        "19814300": {
+            "lat": 51.2863738,
+            "lon": 12.4114047
+        },
+        "2392743652": {
+            "lat": 51.2864145,
+            "lon": 12.4113464
+        },
+        "1201579292": {
+            "lat": 51.2864705,
+            "lon": 12.4112322
+        },
+        "19815739": {
+            "lat": 51.286545,
+            "lon": 12.4110294
+        },
+        "2916242139": {
+            "lat": 51.2866046,
+            "lon": 12.410823
+        },
+        "19814983": {
+            "lat": 51.2866605,
+            "lon": 12.4106046
+        },
+        "7410521704": {
+            "lat": 51.2867445,
+            "lon": 12.410231
+        },
+        "1201579306": {
+            "lat": 51.2867545,
+            "lon": 12.4101864
+        },
+        "2916242142": {
+            "lat": 51.2867868,
+            "lon": 12.4100318
+        },
+        "19814692": {
+            "lat": 51.2868048,
+            "lon": 12.4098818
+        },
+        "2916242143": {
+            "lat": 51.286821,
+            "lon": 12.409696
+        },
+        "19815835": {
+            "lat": 51.2868245,
+            "lon": 12.4095136
+        },
+        "12378838379": {
+            "lat": 51.2873669,
+            "lon": 12.3979507
+        },
+        "8238770998": {
+            "lat": 51.2873653,
+            "lon": 12.3983717
+        },
+        "371662906": {
+            "lat": 51.2847271,
+            "lon": 12.4166549
+        },
+        "19814643": {
+            "lat": 51.2847149,
+            "lon": 12.4156935
+        },
+        "1189972831": {
+            "lat": 51.2847124,
+            "lon": 12.4153281
+        },
+        "429453948": {
+            "lat": 51.2847117,
+            "lon": 12.4152284
+        },
+        "2092917983": {
+            "lat": 51.2847125,
+            "lon": 12.4150221
+        },
+        "429453946": {
+            "lat": 51.2847128,
+            "lon": 12.4149478
+        },
+        "19814915": {
+            "lat": 51.2847148,
+            "lon": 12.4145833
+        },
+        "1201579273": {
+            "lat": 51.2847214,
+            "lon": 12.4142754
+        },
+        "19815756": {
+            "lat": 51.2847568,
+            "lon": 12.4138577
+        },
+        "2916242136": {
+            "lat": 51.2847899,
+            "lon": 12.4136304
+        },
+        "19814263": {
+            "lat": 51.2848334,
+            "lon": 12.4134137
+        },
+        "2667647995": {
+            "lat": 51.284883,
+            "lon": 12.4132348
+        },
+        "2916242137": {
+            "lat": 51.2849108,
+            "lon": 12.4131293
+        },
+        "19814627": {
+            "lat": 51.2849516,
+            "lon": 12.4130189
+        },
+        "19814896": {
+            "lat": 51.2851652,
+            "lon": 12.4125199
+        },
+        "1201579253": {
+            "lat": 51.2852697,
+            "lon": 12.4123396
+        },
+        "1201579308": {
+            "lat": 51.285049,
+            "lon": 12.4127712
+        },
+        "2427157145": {
+            "lat": 51.2870962,
+            "lon": 12.410918
+        },
+        "7410521707": {
+            "lat": 51.2860163,
+            "lon": 12.4110643
+        },
+        "2427157117": {
+            "lat": 51.2865601,
+            "lon": 12.4105359
+        },
+        "7410521706": {
+            "lat": 51.2864236,
+            "lon": 12.4105649
+        },
+        "1201579260": {
+            "lat": 51.2868204,
+            "lon": 12.4091872
+        },
+        "4499078907": {
+            "lat": 51.2867883,
+            "lon": 12.4088009
+        },
+        "19815625": {
+            "lat": 51.2867618,
+            "lon": 12.4086001
+        },
+        "7862759283": {
+            "lat": 51.2872824,
+            "lon": 12.3925938
+        },
+        "7013855545": {
+            "lat": 51.2872867,
+            "lon": 12.3926168
+        },
+        "19814138": {
+            "lat": 51.2873194,
+            "lon": 12.3927844
+        },
+        "1189972691": {
+            "lat": 51.2873338,
+            "lon": 12.3928814
+        },
+        "5779449114": {
+            "lat": 51.287369,
+            "lon": 12.3933622
+        },
+        "12344496536": {
+            "lat": 51.2866268,
+            "lon": 12.4062148
+        },
+        "7888050626": {
+            "lat": 51.2873712,
+            "lon": 12.3934075
+        }
+    },
+    "node_count": 124
+}

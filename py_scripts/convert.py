@@ -11,6 +11,19 @@ def get_lanes_per_side(lanes_side, lanes_tot):
     else:
         return None
 
+def safe_int(val):
+    try:
+        return int(val)
+    except (TypeError, ValueError):
+        return None
+
+def is_oneway(val):
+    try:
+        if val == 'yes':
+            return True
+        return False
+    except (TypeError, ValueError):
+        return False
 
 p_nodes = {}
 p_edges = []
@@ -44,31 +57,34 @@ for element in data['elements']:
                 )
             )
 
+    p_nodes.update(nodes_tmp)
+
+
+    nodes_list = list(map(int, nodes_tmp.keys()))
     street_segments[len(street_segments)] = {
-        "id": element['id'],
+        "id": int(element['id']),
         "name": tags['name'],
-        "from": list(nodes_tmp.keys())[0],
-        "to": list(nodes_tmp.keys())[-1],
+        "from": nodes_list[0],
+        "to": nodes_list[-1],
         "prev": { "key": None, "pos": None},
         "next": { "key": None, "pos": None},
-        "geometry": list(nodes_tmp.keys()),
+        "geometry": nodes_list,
         "highway": tags['highway'],
-        "maxspeed": tags.get('maxspeed', 50),
-        "maxspeed_conditional": tags.get('maxspeed:hgv:conditional'),
-        "oneway": tags.get('oneway', False),
-        "lanes": tags.get('lanes', 1),
-        "lanes_f": tags.get('lanes:forward'),
-        "lanes_b": tags.get('lanes:backward'),
+        "maxspeed": int(tags.get('maxspeed', 50)),
+        "oneway": is_oneway(tags.get('oneway')),
+        "lanes": int(tags.get('lanes', 1)),
+        "lanes_f": safe_int(tags.get('lanes:forward')),
+        "lanes_b": safe_int(tags.get('lanes:backward')),
         "turn_lanes": tags.get('turn:lanes'),
         "turn_lanes_f": get_lanes_per_side(tags.get('turn:lanes:forward'), tags.get('turn:lanes')),
         "turn_lanes_b": get_lanes_per_side(tags.get('turn:lanes:backward'), tags.get('turn:lanes')),
         "surface": tags.get('surface'),
-        "len_m": sum(dists_tmp),
+        "len_m": round(sum(dists_tmp), 2),
         "len_segments_m": dists_tmp,
         "tags": None,
     }
 
-def save_index(lst, value):
+def safe_index(lst, value):
     try:
         return lst.index(value)
     except ValueError:
@@ -83,21 +99,26 @@ for segment_key in street_segments:
         if segment2_key != segment_key:
             segment2 = street_segments[segment2_key]
 
-            match_index = save_index(segment2['geometry'], s_from)
+            match_index = safe_index(segment2['geometry'], s_from)
             if match_index is not None:
                 segment['prev']['pos'] = match_index
                 segment['prev']['key'] = segment2_key
 
-            match_index = save_index(segment2['geometry'], s_to)
+            match_index = safe_index(segment2['geometry'], s_to)
             if match_index is not None:
                 segment['next']['pos'] = match_index
                 segment['next']['key'] = segment2_key
 
 
-output_data = street_segments
+output_data = {
+    "street_segments": street_segments,
+    "nodes": p_nodes,
+    "node_count": len(p_nodes),
+}
 
 print(json.dumps(output_data, indent=4))
-
+with open("leinestrasse.json", "w") as file:
+    json.dump(output_data, file, indent=4, ensure_ascii=True)
 
 metadata = {
     "metadata": {
